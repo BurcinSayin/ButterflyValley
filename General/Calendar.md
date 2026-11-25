@@ -1,5 +1,5 @@
 # The Vanguard Calendar (VC)
-The calendar is divided into two main eras: Before Vanguard (BV) and After Vanguard (AV). The year of the Eternal Vanguard's triumph over the gods is considered year 0, marking the transition from BV to AV.
+The calendar is divided into two main eras: Before Vanguard (BV) and After Vanguard (AV). The Eternal Vanguard's triumph over the gods marks the first year of the new era, 1 AV.
 
 ## Months
 

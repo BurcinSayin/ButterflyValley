@@ -26,7 +26,7 @@ Over the next two millennia, the Eternal Vanguard faced various challenges as ri
 
 ## The Time of Troubles (-1000 BV to 1 AV)
 
-The millennium leading up to the Vanguard Calendar's year 0 was a period of great conflict and upheaval across Golarion. During this time, the Eternal Vanguard faced its greatest challenges but ultimately emerged victorious.
+The millennium leading up to the Triumph in 1 AV was a period of great conflict and upheaval across Golarion. During this time, the Eternal Vanguard faced its greatest challenges but ultimately emerged victorious.
 
 ## The Triumph of the Vanguard (1 AV)
 
