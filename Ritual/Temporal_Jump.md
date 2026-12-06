@@ -10,7 +10,7 @@ This intricate ritual, developed by Ariadne Timeweaver and her allies based on E
 
 **Critical Success:** All targets arrive at the intended destination in the past without any ill effects, able to act immediately. When the duration ends or when the travelers enter the designated extraction point in the past, they return to the present at the ritual's casting location.
 
-**Success:** The targets safely arrive at the destination time but are disoriented, taking 3d6 mental damage and becoming stunned 3. When the duration ends, they return to the designated extraction point, suffering the same effects.
+**Success:** The targets safely arrive at the destination time but are disoriented, taking 3d6 mental damage and becoming stunned 3. When the duration ends or when the travelers enter the designated extraction point in the past, they return to the present at the ritual's casting location. On return, they again take 3d6 mental damage and become stunned 3.
 
 **Failure:** The ritual fails to transport the targets through time. Any rare reagents are consumed. The targets suffer 6d6 mental damage and are stunned for 1 minute.
 
@@ -20,9 +20,9 @@ This intricate ritual, developed by Ariadne Timeweaver and her allies based on E
 - Only creatures with the "Déjà Vu" ability can be targeted by this ritual. Their unique temporal resonance allows them to maintain coherence during time travel.
 - The targets' attunement to temporal energies enables travel to any point in time, though traveling beyond one's natural lifespan causes an additional 2d6 mental damage upon arrival and return.
 - The ritual requires establishing an extraction point - a specific location in the past that serves as an emergency temporal anchor. When entered, this point triggers an immediate return to the present.
-- Duration must be precisely calculated during casting. The ritual automatically recalls travelers when this duration expires.
+- Duration must be precisely calculated during casting. When this duration expires, the ritual automatically recalls travelers wherever they are; they do not need to reach the extraction point.
 - Each century of temporal displacement increases the strain on travelers, causing an additional 1d6 mental damage upon arrival and return.
-- Compromised extraction points cause temporal turbulence, resulting in return displacement within 1 mile of the ritual's casting location.
+- If the extraction point is compromised, temporal turbulence alters the landing for both timed recall and recall triggered by entering the point. Travelers still return to the present, but arrive within 1 mile of the ritual's casting location instead of at the casting location itself.
 - While the ritual's magic helps stabilize minor temporal paradoxes, major alterations to the timeline can have severe consequences.
 
 ### Known Temporal Phenomena:
