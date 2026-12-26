@@ -14,7 +14,7 @@ Time grows short as power grows tall,\
 Expose the voice before all fall
 
 ## Freedom Town Relation
-Freedom is a town in the border regions of Ustalav and Belkzer Hold (a.k.a Freedom Town). Founded at 4694 AV with no Eternal Vanguard presence. Freedom Town has grown into a small community of all those needing to evade the law and willing to make a hard life among the dangers of the region. Tribute is regularly paid in food, gold, and persons to the local orc tribes and the government in Vigil has so far turned a blind eye to the problem
+Freedom is a town in the border regions of Ustalav and Belkzen Hold (a.k.a Freedom Town). Founded at 4694 AV with no Eternal Vanguard presence. Freedom Town has grown into a small community of all those needing to evade the law and willing to make a hard life among the dangers of the region. Tribute is regularly paid in food, gold, and persons to the local orc tribes and the government in Vigil has so far turned a blind eye to the problem
 
 ## Whisperin Tyrant Recent Campaign Info
 References to "grasp", "bound souls", "growing power" etc. and the location of Freedom Town may be interpeted as relation to Whispering Tyrant. At the behest of Deja Vu temporal field agents, information about Whispering Tyrant's latest exploits (a.k.a Tyrants's Grasp events) summarized below. Since there is no written record in original Bastion resources, all info compiled from Liberators Dawn reports.
