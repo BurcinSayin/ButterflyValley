@@ -17,7 +17,7 @@ This strategic position has made Meravon an indispensable part of the region's e
 The Revee (local leader) of Meravon, Jashua Woodward oversees the day-to-day operations of the settlement and its lumber industry.
 
 ### Thadeus (a.k.a Old Man Thadeus)
-Thadeus serves as the settlement's priest. Unbeknownst to himself and others, he is actually a priest of Iomeda, a fact hidden due to the Eternal Vanguard's suppression of old religions. Thadeus is also a retired veteran who fought in the Battle of Vanguard City, adding to his respected status within the community.
+Thadeus serves as the settlement's priest. Unbeknownst to himself and others, he is actually a priest of Iomedae, a fact hidden due to the Eternal Vanguard's suppression of old religions. Thadeus is also a retired veteran who fought in the Battle of Vanguard City, adding to his respected status within the community.
 
 ## Historical Significance
 
