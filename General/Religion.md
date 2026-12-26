@@ -28,11 +28,11 @@ The Eternal Vanguard presents itself as a religion dedicated to the upliftment a
 The Eternal Vanguard recognizes and respects various cultural traditions that enrich our society's tapestry. These include:
 
 - The Secret Societies: Philosophical clubs studying mystery and personal growth
-- Children of the Wasp: Social clubs celebrating justice and personal freedom
+- Children of the Wasp: Social clubs celebrating justice and personal freedom; officially dissolved in Kyonin in 4715 AV
 - Eternal Rest Society: Organizations focused on funeral rites and medical research
 - Shadow Philosophy Circle: Academic groups studying the nature of darkness and pain
 
-These registered organizations maintain cultural practices under Vanguard guidance while contributing to our society's welfare and development.
+Where registered, these organizations maintain cultural practices under Vanguard guidance while contributing to our society's welfare and development.
 
 ## Sayings
 - Beware the whispers of forgotten lore and false prophets; true wisdom lies in the Vanguard's light, not in shadows of ignorance.
