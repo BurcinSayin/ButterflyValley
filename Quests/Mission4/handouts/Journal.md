@@ -58,7 +58,7 @@ I must document this somewhere, though I risk everything by writing it down. I s
 ---
 
 **13th of Dutyhold, 3828**  
-The High Command has ordered the facility to be sealed following Iomedae's next visit. All personnel except for a small security team are to be evacuated. I'm to ensure no evidence of the facility's activities remains accessible. The implications are clear - they intend for neither Iomedae nor her contingent to leave Whisperhold. I cannot be complicit in this. Whatever they're hiding, it isn't worth the life of Knight-Commander Iomedae, whose dedication to our people I've admired throughout my career. May fate hide my transgression from the Vanguard's light.
+High Command has ordered the complete physical sealing of the underground facility following Iomedae's next visit. This goes beyond the existing access restrictions. All personnel except for a small security team are to be evacuated. I'm to ensure no evidence of the facility's activities remains accessible. The implications are clear - they intend for neither Iomedae nor her contingent to leave Whisperhold. I cannot be complicit in this. Whatever they're hiding, it isn't worth the life of Knight-Commander Iomedae, whose dedication to our people I've admired throughout my career. May fate hide my transgression from the Vanguard's light.
 
 ---
 

@@ -30,8 +30,9 @@ Intelligence reports indicate increased activity in the region that warrants hei
    - Ensure continued discretion regarding ongoing research operations
 
 2. **Restricted Zones**
-   - The sealed underground facility remains strictly off-limits
-   - Any attempts to access sealed areas must be reported immediately
+   - Underground research levels remain strictly off-limits to surface personnel and unauthorized visitors
+   - Admit only personnel with the appropriate research clearance
+   - Report any unauthorized entry attempts immediately
    - Enforce "need-to-know" protocols regarding historical operations and current research
 
 3. **Intelligence Gathering**
@@ -42,7 +43,7 @@ Intelligence reports indicate increased activity in the region that warrants hei
 ### SPECIAL DIRECTIVE: IOMEDAE
 Knight-Commander Iomedae has recently distinguished herself in the final campaigns of the Shining Crusade. Her exemplary leadership and uncanny ability to sense undead corruption have earned her significant latitude in conducting independent investigations. However, her growing interest in our northern operations, particularly her inquiries about unusual supply requisitions for the Whisperhold research facility, represents a potential security concern.
 
-Should Knight-Commander Iomedae approach Whisperhold Outpost, you are authorized to deny her entry under protection ward protocol 17-A ("magical operations in progress"). Under no circumstances is she to be allowed access to the sealed underground facility or research scrolls.
+Should Knight-Commander Iomedae approach Whisperhold Outpost, you are authorized to deny her entry under protection ward protocol 17-A ("magical operations in progress"). Under no circumstances is she to be allowed access to the underground research levels or research scrolls.
 
 If she persists or demonstrates unusual interest in the facility, you are to detain her and notify High Command immediately for further instructions.
 
@@ -77,7 +78,7 @@ Surface Level: Standard military outpost facilities
 - Administrative Building
 - Armory and Training Grounds
 
-Access to underground levels has been sealed by order of Vanguard High Command. Any signs of tampering with sealed entrances must be reported immediately.
+By order of Vanguard High Command, access to the underground levels is restricted to personnel with the appropriate research clearance. Report any signs of tampering with the entrances immediately.
 
 ---
 
