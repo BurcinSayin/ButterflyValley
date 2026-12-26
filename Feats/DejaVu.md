@@ -2,7 +2,9 @@
 
 **Background**\
 **Traits** Rare\
-**Access** A fragment of the [latent temporal essence of Yog-Sothoth](YogSothoth_Feats.md), scattered across Golarion by some unknown cause, reached you in the womb; the connection was formed in utero.
+**Access** A fragment of the [latent temporal essence of Yog-Sothoth](YogSothoth_Feats.md) reached you in the womb, forming your connection to the flow of time.
+
+At [Whisperhold](../Quests/Mission4/Report.md), you confirmed that the Vanguard's Temporal Regression rituals contribute to the birth of children with Deja Vu. You later learned that your gift comes from fragments of Yog-Sothoth's essence. How that essence scattered across Golarion remains a mystery.
 
 *You were born with an innate connection to the flow of time. This manifests as frequent experiences of déjà vu, which are actually glimpses of alternate timelines or possible futures. Your unique perception of time grants you an unusual resistance to temporal anomalies and the ability to make subtle alterations to the timestream.*
 

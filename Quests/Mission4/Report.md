@@ -20,7 +20,7 @@ This report focuses on the **strategic implications** based on a synthesis of yo
 
 **2. EXPANDED UNDERSTANDING OF VANGUARD'S MULTIFACETED POWER ACQUISITION & EXPLOITATION:**
 
-The revelations from Whisperhold concerning Starstone refinement for divine power siphoning and the direct link between their "Temporal Regression" rituals and the genesis/targeting of Deja Vu individuals were groundbreaking. However, recent intelligence, when analyzed against your findings and our deeper archives, points to an even broader and more alarming spectrum of power sources the Vanguard is pursuing:
+At Whisperhold, you uncovered how the Vanguard refines Starstone to siphon divine power. You also confirmed that the Vanguard's "Temporal Regression" rituals contribute to the birth of children with Deja Vu. We do not yet know how. Recent intelligence, when analyzed against your findings and our deeper archives, points to an even broader and more alarming spectrum of power sources the Vanguard is pursuing:
 
 * **NEW INTELLIGENCE – Kyonin Starstone Operations (Divine Siphoning Focus):**
     Corroborated intelligence from long-term assets and anomalous energy signatures detected near traditional elven centers indicates a significant, clandestine Vanguard research facility operating deep within **Kyonin**. This facility appears dedicated to advanced Starstone experimentation focused *specifically on divine power manipulation and siphoning*, distinct from overtly temporal research. This aligns with pre-4700 AV Butterfly Valley archival data noting unusual resource allocations to Kyonin by the Vanguard and may explain certain unexplained ecological disturbances and resource diversions sporadically reported by Liberators Dawn from settlements bordering the Fierani Forest. This facility is *not* believed to be primarily engaged in temporal work, making its discovery and purpose a new, critical concern.
@@ -39,7 +39,7 @@ The Vanguard's pursuit of power is more diverse and dangerous than previously un
     * A dedicated analytical team will focus on the potential **Ravounel infernal connection**. Field operations in or near Ravounel will require extreme caution and specialized counter-measures.
     * The Vanguard's pursuit of otherworldly occult knowledge in **Irrisen** is a grave concern. Our efforts will focus on identifying the nature of the knowledge sought and the Vanguard personnel involved. Direct confrontation with these high-level, heavily guarded researchers is to be avoided pending further intelligence.
 * **Deja Vu Asset Security Remains Paramount:**
-    * The direct link between Vanguard temporal rituals and the *creation* of Deja Vu sensitives means your value—and vulnerability—is higher than ever.
+    * The Vanguard actively targets people born with the very sensitivity its rituals help bring about. This puts every Deja Vu operative at heightened risk.
     * Security protocols for all Deja Vu positive personnel are being enhanced. Mandatory training modules on recognizing and resisting advanced psychological manipulation and memory alteration are being rolled out. Assume any captured agent is a target for such methods.
     * Liberators Dawn reports of individuals targeted by Vanguard "special education programs" or those exhibiting unusual prescience will be rigorously cross-referenced for potential Deja Vu extraction missions.
 * **Enhanced Intelligence Network & Alliance Development:**
