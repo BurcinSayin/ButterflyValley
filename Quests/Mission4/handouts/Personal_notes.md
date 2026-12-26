@@ -2,9 +2,7 @@
 *For private review only - secured with personal ward spell*
 
 ## Project Reflections - 17th of Progressflame, 3825
-Our research here at Whisperhold has progressed far beyond my initial expectations. What began as simple experimentation with undead subjects has revealed profound implications about the nature of divine power itself. The Council was right all along—divine essence can be harnessed, redirected, even *transferred*. The implications are staggering.
-
-Each successful binding of a divine spark to undead tissue proves the fundamental theory that has guided our organization's most ambitious work. The path we walk is longer than most realize, but these small successes confirm we move in the right direction.
+Our research here at Whisperhold has progressed far beyond my initial expectations. The Starstone dust is reacting with the undead tissue. I believe a divine spark is taking hold, though we have yet to show that it can make a subject obey. If I am right, the Council's theory is sound: divine essence can be harnessed, redirected, even *transferred*.
 
 I've always maintained that divine entities are humanity's greatest threat—not because they are inherently malevolent, but because they interfere in mortal affairs without accountability. These so-called "gods" play with human lives, demanding worship and obedience while offering little true protection. The Vanguard's vision of removing these troublesome divine powers from our world is not mere ambition—it is necessary for humanity's continued survival and independence.
 
