@@ -21,8 +21,8 @@
 
 * **3640s–3780s AV — Academies of Oppara & Kyonin Border Studies:** Born in 3640 AV. Spends his early elven decades studying abjuration, ancient Thassilonian glyphs, and planar mathematics across Kyonin libraries and imperial academies in Taldor. Demonstrates unusual precision in unraveling magical lattices, drawing Vanguard administrative interest ([Education System](../../../General/Education_System.md)). Disdains high-court academic politics and leaves academia for field research.
 * **3798–3812 AV — Imperial Arcane Consultant:** Enlists as a tactical thaumaturge during the opening decades of the Shining Crusade. Analyzes the ancient warding pylons and necromantic corruption radiating from Ustalavic soil, helping engineers insulate supply routes and coastal beachheads at **Vellumis** and **Vauntil**.
-* **3813–3820 AV — Fort Lorrin & Anti-Siege Runic Warfare:**
-  * Stationed at **Fort Lorrin** during its construction, Vaelin is assigned to the 9th Outriders & Sappers to develop tactical counter-measures against lich-forged siege runes, subterranean death-wards, and indirect necromantic bombardment.
+* **3813–3820 AV — Anti-Siege Runic Warfare:**
+  * **3820 AV:** Vaelin is posted to **Fort Lorrin** during its construction and assigned to the 9th Outriders & Sappers to develop tactical counter-measures against lich-forged siege runes, subterranean death-wards, and indirect necromantic bombardment.
   * Develops field dispelling protocols that allow mortal sappers to breach Tar-Baphon's forward trench lines without triggering soul-draining glyphs.
 * **3821–3824 AV — Hungry Mountains Campaign:**
   * Ranging with the forward pickets into the Hungry Mountains. Deciphers enemy battle-glyphs, identifies necromantic focus pylons from ridge silhouettes, and coordinates counter-battery magic against skeletal artillery.

@@ -24,8 +24,8 @@
 * **3802–3815 AV — The Provost Cadre & Trench Quarantines:**
   * Inducted into the crusader provost corps, Grimm specializes in detecting necrotic infection, sleeper hexes, and camp sabotage across southern Ustalav.
   * Earns his reputation during the long fifteen-year slog, establishing strict quarantine protocols, inspecting puncture wounds with cold-iron probes, and burning infested trenches before plague can spread. Personally executes corrupted deserters and performs rites of final repose over mass graves to prevent mass reanimation.
-* **3816–3822 AV — Fort Lorrin & The 9th Outriders:**
-  * Assigned to **Fort Lorrin** upon its founding in 3820 AV, becoming the chief provost and spiritual warder for the 9th Outriders & Sappers.
+* **3816–3822 AV — Provost Service:**
+  * **3820 AV:** Grimm is assigned to **Fort Lorrin** upon its founding, becoming the chief provost and spiritual warder for the 9th Outriders & Sappers.
   * Works closely with field chirurgeons and Vanguard morticians, developing forensic techniques to identify blackened bile, necrotic marrow rot, and unholy shrapnel in battlefield casualties.
 * **3823–3825 AV — Mountain Purgations & Corpse-Orchards:**
   * Deployed into the Hungry Mountains during the coalition's push. Defends field hospitals against midnight ghoul raids, wielding his black-iron greatsword to sever encroaching horrors.
