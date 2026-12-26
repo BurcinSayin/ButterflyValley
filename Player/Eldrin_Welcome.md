@@ -113,11 +113,11 @@ You were the sole survivor. Bloodied, exhausted, and with your spell reserves ne
 
 ## The Strike Team: Legends, Survivors, and Exploits
 
-You now shelter within the interior of the central Pillar inside the Clockwork City, having slipped through the open pillar door to survive the construct ambush and ready to link up with the legendary strike team (**Esfir, Gerard, Surin, Veyra, Han**, and the memory of their fallen brother **Zstelian**). In the Mountain Facilities, their mission dossiers were studied not as heroic bedtime stories, but as masterclasses in brutal survival:
+You now shelter within the interior of the central Pillar inside the Clockwork City, having slipped through the open pillar door to survive the construct ambush and ready to link up with the legendary strike team (**Esfir, Gerard, Surin, Veyra, Han**, and the memory of their fallen brother **Zstelian**). Before you left for the Mana Wastes, you studied the Sandpoint and Mwangi dossiers in the Mountain Facilities. To you, they were masterclasses in brutal survival.
 
 *   **The Swallowtail Festival in Sandpoint (Mission 1):** You studied the reports of how this team dropped into ancient Varisia to disrupt a Vanguard chronomancy operation. They prevented the staged massacre of the "Eternal Light" adventuring party, preserved critical lore, and shattered the Vanguard’s clean, uncontested alliance with the Thassilonian Runelord Karzoug.
 *   **The Mwangi Living Archives (Mission 3):** You read their accounts of penetrating the deep Mwangi Jungle, where they navigated complex diplomacy with the ancient Ekujae elves and accessed unbroken, pre-Vanguard history preserved within the living trees—lore proving the Vanguard systematically falsified Golarion's past.
-*   **The Kintargo Ritual Heist (Mission 6):** Their most vital operation. While Ash Blackthorn was orchestrating his betrayal back home, this strike team raided the fortified records halls in Cheliax to seize ancient Time Travel ritual tomes. Those books are the only reason the surviving Resistance members still retain the ability to travel through time and fight back.
+*   **The Kintargo Ritual Heist (Mission 6):** At the refugee camp, Ghost told your cell how the strike team had raided the fortified records halls in Cheliax and seized the ancient Time Travel ritual tomes while Ash Blackthorn was betraying the Resistance. Those books are the only reason the surviving Resistance members still retain the ability to travel through time and fight back.
 
 ### Your Perspective on the Party: Pragmatic & Cynical Equals
 
