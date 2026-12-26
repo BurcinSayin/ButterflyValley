@@ -97,10 +97,10 @@
     * [Thrune Proclamations](Quests/Mission6/Thrune_Proclamations.md)
 * Mission 8 (Code Name: Lust)
     * Handouts
-        * [Absalom Gazette 4726](Quests/Mission8/handouts/Absalom_Gazette_4726.md)
-        * [Absalom Tribune 4726](Quests/Mission8/handouts/Absalom_Tribune_4726.md)
-        * [Grand Bazaar Herald 4726](Quests/Mission8/handouts/Grand_Bazaar_Herald_4726.md)
-        * [Puddles Press 4726](Quests/Mission8/handouts/Puddles_Press_4726.md)
+        * [Absalom Gazette 4726](Quests/Mission8/Lust/handouts/Absalom_Gazette_4726.md)
+        * [Absalom Tribune 4726](Quests/Mission8/Lust/handouts/Absalom_Tribune_4726.md)
+        * [Grand Bazaar Herald 4726](Quests/Mission8/Lust/handouts/Grand_Bazaar_Herald_4726.md)
+        * [Puddles Press 4726](Quests/Mission8/Lust/handouts/Puddles_Press_4726.md)
 
 ## Magic & Rituals
 * Spells
