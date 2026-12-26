@@ -9,7 +9,7 @@
 
 * **Rank & Billet:** Sergeant Major, Master-at-Arms & Heavy Assault Specialist
 * **Unit:** 1st Vanguard Battalion ("The Iron Sun"), 7th Vanguard Division ("The Sun-Watch") *(Late 3825 AV)*
-* **Heritage & Age:** Kyonin expatriate elf, 210 years old (27 years continuous frontline combat)
+* **Heritage & Age:** Kyonin expatriate elf, 210 years old (27 years of Crusade service)
 * **Distinguishing Panoply:** Blackened Kyonin fine-mesh chain shirt with laminar shoulder-guards, fitted with oiled-leather silent gaskets; twin serrated trench swords. Notched elven ears from crossbow bolts; silver hair gathered in a crown combat knot; cold, piercing violet eyes; and jagged violet-black necrotic scars across his torso and left shoulder.
 * **The Ground Reality:** Aeluran harbors zero sentimentality for imperial propaganda or theological sermons. He judges commanders by whether they know how to brace a timber palisade, keep pikes dry, and preserve human lives. He holds deep contempt for vain nobles who spend soldiers' lives on personal glory.
 * **Combat Reflex (*"Blade-Premonition"*):** In close-quarters fighting, Aeluran's senses anticipate enemy movements with impossible precision. He ducks, parries, and counters strikes before enemy weapons fall. Subordinates revere this as peerless elven reflex, while Eternal Vanguard war-chaplains officially explain his martial anticipation as a divine blessing channeled from the combined good will and unyielding martial resolve of the crusader ranks; to him, it feels like an eerie, cold curse of reenacting violent motions he has already lived.
