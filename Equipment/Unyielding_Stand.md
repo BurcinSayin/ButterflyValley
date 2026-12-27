@@ -16,10 +16,11 @@ The *Shard of the Unyielding Stand* resonates with divine spellcasters who uphol
 
   * **Unyielding Stand:**\
   **Activation:** 1 Reaction (command, envision);\
-  **Trigger:** You are affected by a spell which has a caster\
+  **Trigger:** A caster is about to roll a spell attack against your AC, or you are about to attempt a saving throw against a caster's spell.\
   **Frequency:** Once per day\
   **Duration:** 1 round\
-  **Effect:** You gain a +1 status bonus to your AC or saving throw against spells. If the spell still affects you (either by hitting your AC or requiring a failed save \[*effects as a result of successful save does not trigger this*\]), the caster takes 1d6 spirit damage for each spell level of the triggering spell (DC \[Your Spell or Class DC whichever is higher\] basic Will save) as righteous energy surges back at them.\
+  **Effect:** Activate the shard and spend one daily use before the roll. You gain a +1 status bonus to your AC or saving throw against spells. Apply the bonus and any level-based modifiers or automatic results below when resolving the triggering spell.\
+  **Backlash:** Use the final result. If the triggering spell hits or critically hits you, or you fail or critically fail your saving throw against it, the caster takes 1d6 spirit damage per spell level of the triggering spell (basic Will save against your spell DC or class DC, whichever is higher). A successful or critically successful save causes no backlash, even if the spell still affects you.\
   **Description:** You channel the shard's defensive energies to not only protect yourself but also to send a backlash of divine energy towards the offending spellcaster.
     * **Scaling with Character Level:**
       * **Level 6:** The status bonus to AC or saving throw increases to +2.
