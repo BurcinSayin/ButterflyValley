@@ -30,4 +30,4 @@ You attempt to temporarily disrupt the target's ability to cast divine spells gr
 ---
 
 * **Heightened (4th):** If the target critically fails their Will save, they are Stupefied 2 for the duration (instead of Stupefied 1).
-* **Heightened (6th):** If the target critically fails their Will save, they are Stupefied 2 for the duration. The suppression duration on a simple failure of the Will save increases to 10 minutes. If the Counteract Check was a Critical Success, the penalty to the target's Will save is -3 (instead of -2), and if the Counteract Check was a Success, the penalty is -1.
+* **Heightened (6th):** On a failure or critical failure on the Will save, the target’s ability to cast Vanguard divine spells is suppressed for 10 minutes. On a critical failure, the target is also Stupefied 2 for 10 minutes. If the Counteract Check was a Critical Success, the penalty to the target's Will save is -3 (instead of -2), and if the Counteract Check was a Success, the penalty is -1.
