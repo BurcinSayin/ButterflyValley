@@ -36,8 +36,8 @@ This extracted essence retains all the properties needed for our control matrice
 
 *Personal Question: What other applications might this extraction method have? The control matrices work on undead tissue, but would living subjects respond similarly? The ethical implications are concerning, but the scientific questions are irresistible.*
 
-## Entry 6: Crusade Conclusion (15 Triumphcrest, 3827)
-The Shining Crusade is officially ending. Director Valentin has informed us that our project is now entering its most critical phase. With the crusade's conclusion, we're receiving significantly more resources and a mandate to accelerate our research. The extraction method I developed last year has been designated "high priority" with unexpected attention from Vanguard City itself.
+## Entry 6: Demobilization Confirmed (15 Triumphcrest, 3827)
+We've had confirmation today that the armies of the Shining Crusade are demobilizing. Director Valentin has informed us that our project is now entering its most critical phase. Even as the troops stand down, we're receiving significantly more resources and a mandate to accelerate our research. The extraction method I developed last year has been designated "high priority" with unexpected attention from Vanguard City itself.
 
 I've requested additional specimens with higher cognitive function to test more complex command structures. If we can successfully bind and control such subjects using the extracted divine essence, we'll have exceeded all initial projections. The supply of Starstone dust has been more than doubled, though I'm concerned about storage safety given the unusual properties we've observed.
 
