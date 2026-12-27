@@ -12,7 +12,7 @@ If you have this skill, you know:
 
 **Trained:** You know the core principles of the Vanguard: social welfare, hard work, and justice. You can name key public figures like the Grand Arbiter and members of the Council of Stewards. You're aware that the Vanguard rose to prominence centuries ago.
 
-**Expert:** You understand the Vanguard's adaptable governance style and how it integrates local leadership. You're familiar with the Vanguard Codex and its role in the legal system. You know about major historical events like the Foundation of Vanguard City in -4500 BV.
+**Expert:** You understand the Vanguard's adaptable governance style and how it integrates local leadership. You're familiar with the Vanguard Codex and its role in the legal system. You know about major historical events like the Foundation of Vanguard City in 1 AV.
 
 **Master:** You have deep knowledge of the Vanguard's education system, economic policies, and approach to technological and magical regulation. You can recount the Vanguard's role in significant historical periods like the Golden Age (-3500 to -3000 BV) and the Triumph of the Vanguard (1 AV).
 
