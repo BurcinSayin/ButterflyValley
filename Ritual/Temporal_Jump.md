@@ -8,9 +8,9 @@
 
 This intricate ritual, developed by Ariadne Timeweaver and her allies based on Emperor Xin's 8th rune research, allows the casters to send one to six willing targets with the "Déjà Vu" ability backward in time. Butterfly Valley's founders constructed specialized temporal ritual chambers within the Bastion to harness its unique environment and contain the volatile side effects of temporal displacement; while the ritual can be performed from anywhere, casting it outside these protective chambers exposes the travelers to the full brunt of the temporal phenomena and side effects described below.
 
-**Critical Success:** All targets arrive at the intended destination in the past without any ill effects, able to act immediately. When the duration ends or when the travelers enter the designated extraction point in the past, they return to the present at the ritual's casting location.
+**Critical Success:** All targets arrive at the intended destination in the past without any ill effects, able to act immediately. When the duration ends or the group triggers early recall at the extraction point (see Special), all travelers return to the present at the ritual's casting location.
 
-**Success:** The targets safely arrive at the destination time but are disoriented, taking 3d6 mental damage and becoming stunned 3. When the duration ends or when the travelers enter the designated extraction point in the past, they return to the present at the ritual's casting location. On return, they again take 3d6 mental damage and become stunned 3.
+**Success:** The targets safely arrive at the destination time but are disoriented, taking 3d6 mental damage and becoming stunned 3. When the duration ends or the group triggers early recall at the extraction point (see Special), all travelers return to the present at the ritual's casting location. On return, they again take 3d6 mental damage and become stunned 3.
 
 **Failure:** The ritual fails to transport the targets through time. Any rare reagents are consumed. The targets suffer 6d6 mental damage and are stunned for 1 minute.
 
@@ -19,8 +19,9 @@ This intricate ritual, developed by Ariadne Timeweaver and her allies based on E
 ### Special:
 - Only creatures with the "Déjà Vu" ability can be targeted by this ritual. Their unique temporal resonance allows them to maintain coherence during time travel.
 - The targets' attunement to temporal energies enables travel to any point in time, though traveling beyond one's natural lifespan causes an additional 2d6 mental damage upon arrival and return.
-- The ritual requires establishing an extraction point - a specific location in the past that serves as an emergency temporal anchor. When entered, this point triggers an immediate return to the present.
-- Duration must be precisely calculated during casting. When this duration expires, the ritual automatically recalls travelers wherever they are; they do not need to reach the extraction point.
+- **Early recall:** The ritual requires an extraction point in the past that serves as an emergency temporal anchor. As soon as more than half of the physically present travelers are inside the point, the ritual immediately recalls the entire group. A tie or minority recalls no one.
+- Count physically present travelers both inside and outside the point. Exclude anyone currently phased by Temporal Phase Disruption or held in stasis by Chrono-Stalker Interference from both counts. For example, if all six travelers are physically present, four must be inside. If two are phased or in stasis, three of the remaining four must be inside.
+- **Timed recall:** Duration must be precisely calculated during casting. When it expires, the ritual automatically recalls everyone wherever they are, regardless of how many reached the extraction point. Both early and timed recall bring back phased travelers and those in stasis.
 - Each century of temporal displacement increases the strain on travelers, causing an additional 1d6 mental damage upon arrival and return.
 - If the extraction point is compromised, temporal turbulence alters the landing for both timed recall and recall triggered by entering the point. Travelers still return to the present, but arrive within 1 mile of the ritual's casting location instead of at the casting location itself.
 - While the ritual's magic helps stabilize minor temporal paradoxes, major alterations to the timeline can have severe consequences.
@@ -34,6 +35,6 @@ This intricate ritual, developed by Ariadne Timeweaver and her allies based on E
 
 4. **Temporal Confluence:** The ritual occasionally generates convergence points where different temporal threads intersect, allowing additional agents to join ongoing missions through these natural temporal crossroads.
 
-5. **Sympathetic Temporal Bonding:** Travelers develop a temporal resonance with each other during the ritual. This creates a form of temporal tether between all participants. When a majority of the bonded travelers moves between timelines (either returning to the present or remaining in the past), their temporal resonance pulls the minority with them. This sympathetic bond ensures the group remains temporally unified.
+5. **Sympathetic Temporal Bonding:** Travelers develop a temporal resonance with each other during the ritual. This creates a form of temporal tether between all participants. When more than half of the physically present travelers move between timelines, the tether pulls all other bonded travelers with them, including those who are phased or in stasis. This bond keeps the group together during early recall.
 
 These temporal effects were extensively documented by Butterfly Valley's chronomancers through careful observation and experimentation across generations of temporal operations. Understanding and accounting for these phenomena is crucial for successful temporal operations, particularly when casting without the shielding of the Bastion's specialized ritual chambers.
