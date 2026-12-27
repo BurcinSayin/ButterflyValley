@@ -1913,7 +1913,8 @@ You send your mind and soul into the target's body, attempting to take control. 
 
 **Saving Throw** basic Reflex
 
-**Requirements** The target is suffering from the persistant damage of baleful bane or are you are sustaining divine might.
+**Requirements** You are sustaining *divine might*, or at least one creature in the central 10-foot burst is taking persistent damage from *baleful bane*.
+
 You unleash a devastating explosion of divine energy. You call forth the sword of confession that smites the area and deals 12d6 slashing damage to any creatures in the 10-foot burst at the center of its area of effect before exploding, dealing 6d12 damage, of the energy type selected when you cast baleful bane (or divine might if you're an omdura), to any creatures in its 30-foot burst. The saving throw applies to both the slashing and the energy damage.
 
 # FAQ
