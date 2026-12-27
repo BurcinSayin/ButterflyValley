@@ -11,16 +11,16 @@
 
 ---
 
-You attempt to temporarily disrupt the target's ability to cast divine spells granted by the Eternal Vanguard's unorthodox methods. This requires you to succeed on a Counteract Check against the target.
+You attempt to temporarily disrupt the target's ability to cast divine spells granted by the Eternal Vanguard's unorthodox methods. Attempt a Counteract Check against the target. If the result below allows you to counteract the target, it must then attempt a Will save against your Spell DC. Otherwise, it attempts no save.
 
 **Outcome of the Counteract Check:**
 
-* **Critical Success:** Counteract the target if its counteract level is no more than 3 levels higher than your effect’s counteract level. The target must attempt a Will save against your Spell DC, but they do so with a –2 circumstance penalty.
-* **Success:** Counteract the target if its counteract level is no more than 1 level higher than your effect’s counteract level. The target must attempt a Will save against your Spell DC.
-* **Failure:** Counteract the target if its counteract level is lower than your effect’s counteract level. The target must attempt a Will save against your Spell DC, but they do so with a +2 circumstance bonus.
+* **Critical Success:** Counteract the target if its counteract level is no more than 3 levels higher than your effect’s counteract level. The target takes a –2 circumstance penalty to its Will save.
+* **Success:** Counteract the target if its counteract level is no more than 1 level higher than your effect’s counteract level.
+* **Failure:** Counteract the target if its counteract level is lower than your effect’s counteract level. The target gains a +2 circumstance bonus to its Will save.
 * **Critical Failure:** The spell unravels improperly, causing psychic feedback. You are Stupefied 1 for 1 round.
 
-**Will Save** (Attempted if Counteracting is possible):
+**Will Save:**
 
 * **Critical Success:** The target manages to maintain their spellcasting ability despite the disruption; the spell has no effect.
 * **Success:** The target’s ability to cast Vanguard divine spells is suppressed for 1 round.
