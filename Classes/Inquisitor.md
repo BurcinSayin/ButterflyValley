@@ -1674,7 +1674,7 @@ The word and scriptures of your deity and your ideal become written in the air a
 
 **Range** 30 feet; **Targets** 3 creature
 
-**Saving Throw** Dexterity; **Duration** varies
+**Saving Throw** Reflex; **Duration** varies
 You cage a creature in divine light, making it unable to act. 
 
 **Critical Success** The target is unaffected.
