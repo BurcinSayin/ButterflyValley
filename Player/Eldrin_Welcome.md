@@ -42,7 +42,7 @@ Together, your cell calculated complex chronological vectors for the [Temporal J
 
 During your service in Field Cell 7, you completed four dangerous ground operations on Golarion. The intelligence, decrypted ciphers, and forbidden histories you recovered define your expertise:
 
-### 1. The Sunken Vault of Aethel’s Vigil (Kyonin / Sovyrian Junction)
+### 1. The Sunken Vault of Kyonin (Sovyrian Junction)
 * **Operational Goal:** Infiltrate submerged pre-Earthfall elven ruins near the Tanglebriar border to extract astronomical star-charts and archives before demonic patrols overran the sector.
 * **What You Discovered & Recovered:**
   * **Kyonin Partisan Network & Auramesties’ Archives:** You established contact with the Lantern Bearers resistance network and secured the confidential research notes of **Auramesties**, former First Speaker of the Winter Council. Deciphering his astronomical journals revealed that Auramesties was secretly investigating **Yog-Sothoth**—the cosmic entity of Time and Space—in a desperate effort to understand the unfathomable cosmic patron behind the Vanguard's chronomancy.

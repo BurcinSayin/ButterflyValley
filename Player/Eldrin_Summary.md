@@ -34,7 +34,7 @@ Here is a structured summary of [Eldrin_Welcome.md](Eldrin_Welcome.md), broken d
 
 ### 2. Recovered Lore & Intelligence (Info)
 
-* **Operation 1: Kyonin (Sunken Vault of Aethel's Vigil)**
+* **Operation 1: The Sunken Vault of Kyonin**
   * Decrypted notes of **Auramesties** revealing he investigated **Yog-Sothoth** as the cosmic entity behind Vanguard chronomancy.
   * Recovered records of **Milani's** rebellion and ambushes against Vanguard research convoys.
   * Discovered the Vanguard signed a secret non-aggression pact with demon lord **Treerazer** in 2560 AV to force elven submission.
