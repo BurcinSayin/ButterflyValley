@@ -33,7 +33,7 @@ More specialized equipment arrived today. Caught a glimpse of requisition forms 
 ---
 
 **15th of Wealthgrow, 3827**  
-The Shining Crusade is officially ending. There's talk of reassignment for many of the outposts, but Director Valentin has made it clear that our facility will continue operations. If anything, the researchers seem to be working with increased urgency. Supply deliveries have nearly doubled in frequency.
+Received preliminary notice today to prepare for the end of the Shining Crusade. There's talk of reassignment for many of the outposts, but Director Valentin has made it clear that our facility will continue operations. If anything, the researchers seem to be working with increased urgency. Supply deliveries have nearly doubled in frequency.
 
 ---
 
