@@ -26,7 +26,7 @@ The High Inquisitor's face hardens, the runes on his skin accelerating their mov
 
 The battle erupts with impossible speed. Iomedae and her knights fight with supernatural skill, their weapons trailing silver light as they cut through the Vanguard forces. But the High Inquisitor's team wields strange weapons that seem to distort the very fabric of reality around them. Where they strike, mysterious energies warp—wounds appear before blades connect, knights age decades in seconds. The tattoos on the Vanguard forces flare with each attack, forming protective sigils and offensive runes that leap from skin to weapon.
 
-You watch as Iomedae's seven companions fall one by one, succumbing to the dark energies and temporal distortions. Some knights age centuries in moments before collapsing, others vanish into rifts in reality, their screams cut short, while the rest are struck down by the Vanguard agents' profane power, their bodies lifeless on the glade floor. Each knight falls defending their commander and their ideals to the very last.
+You watch as Iomedae's seven companions fall one by one, succumbing to the dark energies and temporal distortions. Some knights age centuries in moments before collapsing. Rifts in reality tear open beside others, sucking in their spirits. Their screams give way to the clatter of steel as their lifeless bodies hit the glade floor. The Vanguard agents strike down the rest with their profane power. Each knight falls defending their commander and their ideals to the very last.
 
 Despite the overwhelming force against her, Iomedae fights on. Her sword blazes with silver fire as she cuts through the Vanguard's ranks, making her way toward the High Inquisitor himself.
 
@@ -56,4 +56,4 @@ The Vengeance-Bearer gathers the fragments of Iomedae's shattered sword, now sev
 
 With a final look at the fallen knight, the winged figure dissolves into motes of silver light that scatter into the night sky. Something of his presence seems to linger in the shimmering fragment, though in what manner you cannot say.
 
-As he vanishes, Iomedae's seven loyal knights bodies gently dissolve, and from that hallowed ground spring vibrant blooms of daisy-like flowers, their pure white petals radiating around a vivid crimson center – the 'knight's tears.' These flowers pulse with a soft, sorrowful light. The seven blackened patches where the Vanguard agents fell continue to smolder with a palpable aura of dread.
+As he vanishes, the bodies of Iomedae's seven loyal knights gently dissolve, and from that hallowed ground spring vibrant blooms of daisy-like flowers, their pure white petals radiating around a vivid crimson center – the 'knight's tears.' These flowers pulse with a soft, sorrowful light. The seven blackened patches where the Vanguard agents fell continue to smolder with a palpable aura of dread.
