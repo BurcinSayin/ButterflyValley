@@ -10,7 +10,7 @@ This intricate ritual, developed by Ariadne Timeweaver and her allies based on E
 
 **Future travel:** No secondary caster can know the history of an era that hasn't happened yet. For a jump into the future, the secondary Lore check is automatically a **Critical Failure**. Do not roll it. Resolve Arcana normally, then apply a –4 circumstance penalty to the primary Occultism check and reduce its result by one degree of success. A critical success on that check therefore becomes a success, and the travelers suffer the arrival and return effects listed under **Success**.
 
-**Critical Success:** All targets arrive at the intended destination without any ill effects, able to act immediately. When the duration ends or the group triggers early recall at the extraction point (see Special), all travelers return to the present at the ritual's casting location.
+**Critical Success:** All targets arrive at the intended destination and can act immediately. When the duration ends or the group triggers early recall at the extraction point (see Special), all travelers return to the present at the ritual's casting location. Travelers avoid the 3d6 mental damage and stunned 3 from disorientation in both directions. On arrival and again on return, each traveler still takes 1d6 mental damage per century of displacement, plus 2d6 mental damage if the jump exceeds their natural lifespan (see Special).
 
 **Success:** The targets safely arrive at the destination time but are disoriented, taking 3d6 mental damage and becoming stunned 3. When the duration ends or the group triggers early recall at the extraction point (see Special), all travelers return to the present at the ritual's casting location. On return, they again take 3d6 mental damage and become stunned 3.
 
