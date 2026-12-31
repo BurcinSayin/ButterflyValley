@@ -26,7 +26,7 @@
 
 *(Ghost gestures to the north. Her tone is measured, laying out their precarious options.)*
 
-"We have paths forward, though none are safe. We can cast the ritual anywhere. Right here by this fire, if we have to. Without the chambers, the side effects will hit us a lot harder. And wherever we cast it, we still need an extraction point in the past in case we have to pull out early. Ariadne... she's dead, but she's not silent. She speaks in her sleep, muttering about the north. We don't know what lies in the north, but since she is pointing us there, it must align with our resistance goals. Following the whispers of a dead time-weaver is madness, but it might be the only madness the Vanguard can't predict."
+"We have paths forward, though none are safe. We can cast the ritual anywhere. Right here by this fire, if we have to. Without the chambers, the side effects will hit us a lot harder. And wherever we cast it, we still need an extraction point in the era we're jumping to in case we have to pull out early. Ariadne... she's dead, but she's not silent. She speaks in her sleep, muttering about the north. We don't know what lies in the north, but since she is pointing us there, it must align with our resistance goals. Following the whispers of a dead time-weaver is madness, but it might be the only madness the Vanguard can't predict."
 
 *(She turns south, looking towards the distant, unseen city of the Bastion.)*
 
