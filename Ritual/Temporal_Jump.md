@@ -6,7 +6,7 @@
 **Range:** 10 feet; **Target:** one to six willing creatures with the "Déjà Vu" ability
 **Duration:** varies
 
-This intricate ritual, developed by Ariadne Timeweaver and her allies based on Emperor Xin's 8th rune research, allows the casters to send one to six willing targets with the "Déjà Vu" ability backward in time. Butterfly Valley's founders constructed specialized temporal ritual chambers within the Bastion to harness its unique environment and contain the volatile side effects of temporal displacement; while the ritual can be performed from anywhere, casting it outside these protective chambers exposes the travelers to the full brunt of the temporal phenomena and side effects described below.
+This intricate ritual, developed by Ariadne Timeweaver and her allies based on Emperor Xin's 8th rune research, allows the casters to send one to six willing targets with the "Déjà Vu" ability backward in time. Casters can perform the ritual anywhere, but every casting requires an emergency extraction point in the past (see **Early recall** below). Butterfly Valley's founders built specialized temporal ritual chambers within the Bastion that harness its unique environment to greatly reduce the side effects travelers experience. Outside the chambers, travelers face the full effects described below.
 
 **Critical Success:** All targets arrive at the intended destination in the past without any ill effects, able to act immediately. When the duration ends or the group triggers early recall at the extraction point (see Special), all travelers return to the present at the ritual's casting location.
 
